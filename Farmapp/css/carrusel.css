@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#conteItemsCarrusel{
+	height: 500px;
+	overflow: hidden;
+}
+
+.itemCarrusel{
+	height: 100%;
+	position: relative;
+}
+
+.tarjetaCarrusel{
+	height: 100%;
+}
+
+.flechascarrusel{
+	position: absolute;
+	top: 0;
+	height: 100%;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px;
+}
+
+#tarjetacarrusel-1{
+	background-color: #ffccff;
+}
+
+#tarjetacarrusel-2{
+	background-color: #cc99ff;
+}
+
+#tarjetacarrusel-3{
+	background-color: #ccffcc;
+}
+
+a{
+	text-decoration: none;
+}
+
+i{
+	color: #76D7C4;
+}
+
+#contePuntos{
+	display: flex;
+	justify-content: space-around;
+	background-color: #B0BEC5;
+}
+
+#contePuntos > a{
+	font-size: 1.5em;
+	font-style: none;
+	color: black;
+}
+
+#conteItemsCarrusel img{
+	width: 100%;
+	height: 100%;
+}
+
+@keyframes slide {
+
+	0% {
+		margin-left: 0%;
+	}
+
+	20% {
+		margin-left: 0%;
+	}
+
+	25% {
+		margin-left: -100%;
+	}
+
+	45% {
+		margin-left: -100%;
+	}
+
+	50% {
+		margin-left: -200%;
+	}
+
+	70% {
+		margin-left: -200%;
+	}
+
+	75% {
+		margin-left: -300%;
+	}
+
+	100% {
+		margin-left: -300%;
+	}
+}
